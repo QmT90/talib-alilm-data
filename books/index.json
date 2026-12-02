@@ -1,0 +1,1765 @@
+{
+ "source": "OpenITI — https://github.com/OpenITI",
+ "license": "CC BY-NC-SA 4.0",
+ "scholars": [
+  {
+   "id": "ibn_qayyim",
+   "name": "ابن قيم الجوزية",
+   "death": 751,
+   "note": "شمس الدين محمد بن أبي بكر، تلميذ شيخ الإسلام ابن تيمية، صاحب زاد المعاد ومدارج السالكين.",
+   "books": [
+    {
+     "id": "book_ibn_qayyim_aclammuwaqqicin",
+     "slug": "AclamMuwaqqicin",
+     "title": "إعلام الموقعين عن رب العالمين",
+     "file": "books/ibn_qayyim/AclamMuwaqqicin.tbook.json.gz",
+     "bytes": 1099012,
+     "sha256": "7dd2ae18d955baaeee9fec1ec7ae6b5c9a7a12ee1df043421ca07978d350df9f",
+     "installed_bytes": 9661847,
+     "entries": 696,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_ahkamahldhimma",
+     "slug": "AhkamAhlDhimma",
+     "title": "أحكام أهل الذمة",
+     "file": "books/ibn_qayyim/AhkamAhlDhimma.tbook.json.gz",
+     "bytes": 398039,
+     "sha256": "641c6ebe8a2c902fb9df8e45c14a6fdf487d8db2a88f2d515f51949e0cfb5797",
+     "installed_bytes": 3611702,
+     "entries": 326,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_amthalfiquran",
+     "slug": "AmthalFiQuran",
+     "title": "الأمثال في القرآن",
+     "file": "books/ibn_qayyim/AmthalFiQuran.tbook.json.gz",
+     "bytes": 32480,
+     "sha256": "b959dee7ae4da245c80f40f48f8b2b8a9932b84608f0b91c51da7ec67ab1dab2",
+     "installed_bytes": 255107,
+     "entries": 67,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_asmamuallafatibntaymiya",
+     "slug": "AsmaMuallafatIbnTaymiya",
+     "title": "أسماء مؤلفات شيخ الإسلام ابن تيمية",
+     "file": "books/ibn_qayyim/AsmaMuallafatIbnTaymiya.tbook.json.gz",
+     "bytes": 10278,
+     "sha256": "b58b708d64c68045dd74ace4614c92783fe5e5aae0045fbcbc636034f58a56e1",
+     "installed_bytes": 100498,
+     "entries": 328,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_qayyim_asrarsalat",
+     "slug": "AsrarSalat",
+     "title": "أسرار الصلاة",
+     "file": "books/ibn_qayyim/AsrarSalat.tbook.json.gz",
+     "bytes": 27298,
+     "sha256": "0de44901f22125640187a6ed3f56817ecd4b6fb71b857e84b3c46262f7ad40eb",
+     "installed_bytes": 215501,
+     "entries": 6,
+     "subject": ""
+    },
+    {
+     "id": "book_ibn_qayyim_badaicfawaid",
+     "slug": "BadaicFawaid",
+     "title": "بدائع الفوائد",
+     "file": "books/ibn_qayyim/BadaicFawaid.tbook.json.gz",
+     "bytes": 692520,
+     "sha256": "709e25cf51c59bfd325b2d0ed487900737aa8dac09607f624e8b80137a814fb0",
+     "installed_bytes": 5857293,
+     "entries": 174,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_cuddatsabirin",
+     "slug": "CuddatSabirin",
+     "title": "عدة الصابرين وذخيرة الشاكرين",
+     "file": "books/ibn_qayyim/CuddatSabirin.tbook.json.gz",
+     "bytes": 189692,
+     "sha256": "3ead2ed7523e860783670ac01779a9033d88e30cd95b147d5f25e2ee50f94f3b",
+     "installed_bytes": 1591442,
+     "entries": 56,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_dawadawa",
+     "slug": "DaWaDawa",
+     "title": "الجواب الكافي لمن سأل عن الدواء الشافي أو الداء والدواء",
+     "file": "books/ibn_qayyim/DaWaDawa.tbook.json.gz",
+     "bytes": 190522,
+     "sha256": "9a318a75a521c33511fe84df8e00b9ca29c208c4ea84b5a8f8be7ed31bbedb82",
+     "installed_bytes": 1559910,
+     "entries": 120,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_faidajalila",
+     "slug": "FaidaJalila",
+     "title": "فائدة جليلة في قواعد الأسماء الحسنى",
+     "file": "books/ibn_qayyim/FaidaJalila.tbook.json.gz",
+     "bytes": 12697,
+     "sha256": "1fd008304caaa5595d34951a9ed776e277c4401c3765a6279c4415ce7b2f23d6",
+     "installed_bytes": 100287,
+     "entries": 27,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_fawaid",
+     "slug": "Fawaid",
+     "title": "الفوائد",
+     "file": "books/ibn_qayyim/Fawaid.tbook.json.gz",
+     "bytes": 150465,
+     "sha256": "a058661acc0652436a28c314d8d99d4a004cc579e3aa4221b4d1969a794c438b",
+     "installed_bytes": 1215777,
+     "entries": 126,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_fawaidhadithiyya",
+     "slug": "FawaidHadithiyya",
+     "title": "فوائد حديثية وفيه فوائد في الكلام على حديث الغمامة وحديث الغزالة والضب وغيره",
+     "file": "books/ibn_qayyim/FawaidHadithiyya.tbook.json.gz",
+     "bytes": 28630,
+     "sha256": "9f45041b95908d047e2e2ffc4c5e1b4f832914b1205af5a819ef5a1532d580f6",
+     "installed_bytes": 243194,
+     "entries": 31,
+     "subject": ""
+    },
+    {
+     "id": "book_ibn_qayyim_furusiyya",
+     "slug": "Furusiyya",
+     "title": "الفروسية",
+     "file": "books/ibn_qayyim/Furusiyya.tbook.json.gz",
+     "bytes": 137222,
+     "sha256": "491b54567151c061e5dd1d40293e29da279f0db0f931650e67814d7c4035556f",
+     "installed_bytes": 1218696,
+     "entries": 162,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_futyafisighathamd",
+     "slug": "FutyaFiSighatHamd",
+     "title": "فتيا في صيغة الحمد - ت البطاطي ط عالم الفوائد",
+     "file": "books/ibn_qayyim/FutyaFiSighatHamd.tbook.json.gz",
+     "bytes": 23606,
+     "sha256": "084c4a3a1d9ebccdc0f908112e766a996ce298595955ddc9485fc60edd12b467",
+     "installed_bytes": 157544,
+     "entries": 5,
+     "subject": ""
+    },
+    {
+     "id": "book_ibn_qayyim_hadiarwah",
+     "slug": "HadiArwah",
+     "title": "حادي الأرواح إلى بلاد الأفراح",
+     "file": "books/ibn_qayyim/HadiArwah.tbook.json.gz",
+     "bytes": 236319,
+     "sha256": "73ed665b50310a7b28b4267cb100acf7efbf6d08dfcbe298188d23786d99f135",
+     "installed_bytes": 2158699,
+     "entries": 95,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_hashiyacalasunanabidawud",
+     "slug": "HashiyaCalaSunanAbiDawud",
+     "title": "حاشية ابن القيم على سنن أبي داود",
+     "file": "books/ibn_qayyim/HashiyaCalaSunanAbiDawud.tbook.json.gz",
+     "bytes": 376255,
+     "sha256": "7d58c772f149ca77f2a7236a3a2a360014cd3296a3648fb2ff463fe407790a83",
+     "installed_bytes": 3510091,
+     "entries": 100,
+     "subject": "فقه الحديث والمذاهب الأخرى :: كتب الحديث النبوي الشريف وتراجم الرواة :: كتب الشروح"
+    },
+    {
+     "id": "book_ibn_qayyim_hidayathayara",
+     "slug": "HidayatHayara",
+     "title": "هداية الحيارى في أجوبة اليهود والنصارى",
+     "file": "books/ibn_qayyim/HidayatHayara.tbook.json.gz",
+     "bytes": 190135,
+     "sha256": "6c0f3d1f30f8728b0f2f0fbbb83dd48a3a5bcadf36e9605ed1123940ff7fd86a",
+     "installed_bytes": 1598946,
+     "entries": 124,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_ighathatlahfan",
+     "slug": "IghathatLahfan",
+     "title": "إغاثة اللهفان في حكم طلاق الغضبان",
+     "file": "books/ibn_qayyim/IghathatLahfan.tbook.json.gz",
+     "bytes": 21559,
+     "sha256": "db97668332929d8595ee041ffe24e75bd8f34e7a05caafbd7532211933cc2c41",
+     "installed_bytes": 176741,
+     "entries": 37,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_ijtimacjuyush",
+     "slug": "IjtimacJuyush",
+     "title": "اجتماع الجيوش الإسلامية",
+     "file": "books/ibn_qayyim/IjtimacJuyush.tbook.json.gz",
+     "bytes": 138170,
+     "sha256": "ec3985b9532a908c820b3a0239f59b6400b3d857c485d1fc9d9ff1a9a5b62fec",
+     "installed_bytes": 1231727,
+     "entries": 198,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_jalaafham",
+     "slug": "JalaAfham",
+     "title": "جلاء الأفهام في فضل الصلاة على محمد خير الأنام",
+     "file": "books/ibn_qayyim/JalaAfham.tbook.json.gz",
+     "bytes": 157939,
+     "sha256": "2750c70ea3d38655e9783cf9eb053beea8665f41d5f827c054cca5f44c93a859",
+     "installed_bytes": 1537368,
+     "entries": 154,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_jawabfisiyaghhamd",
+     "slug": "JawabFiSiyaghHamd",
+     "title": "جواب في صيغ الحمد",
+     "file": "books/ibn_qayyim/JawabFiSiyaghHamd.tbook.json.gz",
+     "bytes": 10470,
+     "sha256": "55ce90f1a0fece743223047ec37a70f9755340180d74a70e9a1250e40eed8b04",
+     "installed_bytes": 91124,
+     "entries": 43,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_kafiyashafiya",
+     "slug": "KafiyaShafiya",
+     "title": "متن القصيدة النونية",
+     "file": "books/ibn_qayyim/KafiyaShafiya.tbook.json.gz",
+     "bytes": 155998,
+     "sha256": "92f106ac1f83ddf192bf4d73f38c9523f769166abe6f0aa83e9abc3038d29e8b",
+     "installed_bytes": 1267290,
+     "entries": 102,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_kalamcalamasalatsamac",
+     "slug": "KalamCalaMasalatSamac",
+     "title": "الكلام على مسألة السماع",
+     "file": "books/ibn_qayyim/KalamCalaMasalatSamac.tbook.json.gz",
+     "bytes": 150951,
+     "sha256": "612393315a2b14968e26db73d245c87354912c1ccf161175d63752c329257434",
+     "installed_bytes": 1251762,
+     "entries": 47,
+     "subject": ""
+    },
+    {
+     "id": "book_ibn_qayyim_madarijsalikin",
+     "slug": "MadarijSalikin",
+     "title": "مدارج السالكين بين منازل إياك نعبد وإياك نستعين",
+     "file": "books/ibn_qayyim/MadarijSalikin.tbook.json.gz",
+     "bytes": 1011346,
+     "sha256": "46098ce3e83dba613c8da3d55edb932267ed006f47cd7f6c8912d447aab56234",
+     "installed_bytes": 8401340,
+     "entries": 652,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_manarmunif",
+     "slug": "ManarMunif",
+     "title": "المنار المنيف في الصحيح والضعيف",
+     "file": "books/ibn_qayyim/ManarMunif.tbook.json.gz",
+     "bytes": 40079,
+     "sha256": "9932449e31238a3ffaea864fb3cb45fd6436ee6b741a01f5d8422cc18455cb95",
+     "installed_bytes": 345851,
+     "entries": 385,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_miftahdarsacada",
+     "slug": "MiftahDarSacada",
+     "title": "مفتاح دار السعادة ومنشور ولاية العلم والإرادة",
+     "file": "books/ibn_qayyim/MiftahDarSacada.tbook.json.gz",
+     "bytes": 615577,
+     "sha256": "d06629b0e87bf32890c092279bbbb0102e0341a32464a2cba72732b968374beb",
+     "installed_bytes": 5188559,
+     "entries": 277,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_naqdmanqul",
+     "slug": "NaqdManqul",
+     "title": "نقد المنقول والمحك المميز بين المردود والمقبول",
+     "file": "books/ibn_qayyim/NaqdManqul.tbook.json.gz",
+     "bytes": 23834,
+     "sha256": "c3fca59113508f062bba2b776dc422021a9c96c245970e9b53ce37e7a11975ed",
+     "installed_bytes": 196064,
+     "entries": 6,
+     "subject": "العلل :: كتب الأحاديث الضعيفة والموضوعة :: كتب العلل والأحكام"
+    },
+    {
+     "id": "book_ibn_qayyim_rafcyadaynfisalat",
+     "slug": "RafcYadaynFiSalat",
+     "title": "رفع اليدين في الصلاة",
+     "file": "books/ibn_qayyim/RafcYadaynFiSalat.tbook.json.gz",
+     "bytes": 97198,
+     "sha256": "343f78fe0aeee6312921149dfeac31e2d9254cba6a1636c8830144418a251aa8",
+     "installed_bytes": 815665,
+     "entries": 39,
+     "subject": ""
+    },
+    {
+     "id": "book_ibn_qayyim_rawdatmuhibbin",
+     "slug": "RawdatMuhibbin",
+     "title": "روضة المحبين ونزهة المشتاقين",
+     "file": "books/ibn_qayyim/RawdatMuhibbin.tbook.json.gz",
+     "bytes": 240371,
+     "sha256": "777c3805a1fd567cfc2343c465ea224d1abe009b012a9de5bced32a3b70924eb",
+     "installed_bytes": 1935650,
+     "entries": 63,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_risalailaahadikhwan",
+     "slug": "RisalaIlaAhadIkhwan",
+     "title": "رسالة ابن القيم إلى احد إخوانه",
+     "file": "books/ibn_qayyim/RisalaIlaAhadIkhwan.tbook.json.gz",
+     "bytes": 12428,
+     "sha256": "31e220a1cf24f846e9eff4b8a1f7ed344f65ea17525834d53ee61089c5d222fb",
+     "installed_bytes": 93845,
+     "entries": 11,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_risalatabukiyya",
+     "slug": "RisalaTabukiyya",
+     "title": "الرسالة التبوكية = زاد المهاجر إلى ربه",
+     "file": "books/ibn_qayyim/RisalaTabukiyya.tbook.json.gz",
+     "bytes": 29925,
+     "sha256": "d5c7c9afb2832ff816464e8696106aa73b6febabee09ae3101092f85500e7d46",
+     "installed_bytes": 237457,
+     "entries": 15,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_ruhfikalam",
+     "slug": "RuhFiKalam",
+     "title": "الروح في الكلام على أرواح الأموات والأحياء بالدلائل من الكتاب والسنة",
+     "file": "books/ibn_qayyim/RuhFiKalam.tbook.json.gz",
+     "bytes": 228557,
+     "sha256": "7cda0428c65bef6653828d7fd26b517cbad0acd8f77cc381bfc64b14a96a7a3f",
+     "installed_bytes": 1985159,
+     "entries": 168,
+     "subject": "العقيدة"
+    },
+    {
+     "id": "book_ibn_qayyim_salat",
+     "slug": "Salat",
+     "title": "الصلاة وأحكام تاركها",
+     "file": "books/ibn_qayyim/Salat.tbook.json.gz",
+     "bytes": 105168,
+     "sha256": "21ab335c5915f2822ec43de972b83a4d577b141315ee277c6b4a9cc63138f69e",
+     "installed_bytes": 947953,
+     "entries": 30,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_sawaciqmursala",
+     "slug": "SawaciqMursala",
+     "title": "الصواعق المرسلة في الرد على الجهمية والمعطلة",
+     "file": "books/ibn_qayyim/SawaciqMursala.tbook.json.gz",
+     "bytes": 475520,
+     "sha256": "816cabc32a447ee9ef337c5c09b4c3d5b54c1a17be7e630be044ecaf8ab23746",
+     "installed_bytes": 4074747,
+     "entries": 124,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_shifacalil",
+     "slug": "ShifaCalil",
+     "title": "شفاء العليل في مسائل القضاء والقدر والحكمة والتعليل",
+     "file": "books/ibn_qayyim/ShifaCalil.tbook.json.gz",
+     "bytes": 399695,
+     "sha256": "7477e472c73156525c6df1c54c28d81f1132cd5f5658461b2353d7331a3cb088",
+     "installed_bytes": 3491294,
+     "entries": 106,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_sifatmunafiqin",
+     "slug": "SifatMunafiqin",
+     "title": "صفات المنافقين",
+     "file": "books/ibn_qayyim/SifatMunafiqin.tbook.json.gz",
+     "bytes": 10911,
+     "sha256": "12f63e416b6327c83343e9e6f170471bd72e33202a48786db4b3154b6a631cf0",
+     "installed_bytes": 73152,
+     "entries": 4,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_tafsirquran",
+     "slug": "TafsirQuran",
+     "title": "تفسير القرآن الكريم (ابن القيم)",
+     "file": "books/ibn_qayyim/TafsirQuran.tbook.json.gz",
+     "bytes": 383772,
+     "sha256": "bc6f503bcd84e1b67ed892e4d58bd927e15842bcb3a7777de8f43f0c33aed4a9",
+     "installed_bytes": 3160258,
+     "entries": 382,
+     "subject": "التفاسير"
+    },
+    {
+     "id": "book_ibn_qayyim_tahdhibsunanabidawud",
+     "slug": "TahdhibSunanAbiDawud",
+     "title": "تهذيب سنن أبي داود وإيضاح مشكلاته",
+     "file": "books/ibn_qayyim/TahdhibSunanAbiDawud.tbook.json.gz",
+     "bytes": 322773,
+     "sha256": "f5af8cd4fc10e284818b3881342738978975218d23d7a875781ff8042e4bdebd",
+     "installed_bytes": 3002870,
+     "entries": 101,
+     "subject": ""
+    },
+    {
+     "id": "book_ibn_qayyim_tariqhijratayn",
+     "slug": "TariqHijratayn",
+     "title": "طريق الهجرتين وباب السعادتين",
+     "file": "books/ibn_qayyim/TariqHijratayn.tbook.json.gz",
+     "bytes": 374303,
+     "sha256": "eed2a9e924eded18d2674e88966bbe5b5daead2274955a127be3d12720debda5",
+     "installed_bytes": 3095496,
+     "entries": 96,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_tibbnabawi",
+     "slug": "TibbNabawi",
+     "title": "الطب النبوي (جزء من كتاب زاد المعاد لابن القيم)",
+     "file": "books/ibn_qayyim/TibbNabawi.tbook.json.gz",
+     "bytes": 206630,
+     "sha256": "413a0d260449d68248abbdbf30690797ec7a07abbca31c3b242414d0049a15a9",
+     "installed_bytes": 1707774,
+     "entries": 144,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_tibyanfiaqsamquran",
+     "slug": "TibyanFiAqsamQuran",
+     "title": "التبيان في أقسام القرآن",
+     "file": "books/ibn_qayyim/TibyanFiAqsamQuran.tbook.json.gz",
+     "bytes": 200846,
+     "sha256": "3c3f992bdd145876ed90e862040e09a10e9194530b37e74ae3b5332cdbe95b3e",
+     "installed_bytes": 1671766,
+     "entries": 138,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_tuhfatmawdud",
+     "slug": "TuhfatMawdud",
+     "title": "تحفة المودود بأحكام المولود",
+     "file": "books/ibn_qayyim/TuhfatMawdud.tbook.json.gz",
+     "bytes": 116226,
+     "sha256": "799279b5a628b0b49540ec67f35a9e027341ceb5d5e044538af28b221d549ebb",
+     "installed_bytes": 1043605,
+     "entries": 134,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_turuqhukmiyya",
+     "slug": "TuruqHukmiyya",
+     "title": "الطرق الحكمية",
+     "file": "books/ibn_qayyim/TuruqHukmiyya.tbook.json.gz",
+     "bytes": 207476,
+     "sha256": "1d5a53234cf968f6b0a0c404cd2c6fb52e156293044e645194467628dcfb1c6a",
+     "installed_bytes": 1791409,
+     "entries": 145,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_wabilsayyib",
+     "slug": "WabilSayyib",
+     "title": "الوابل الصيب من الكلم الطيب",
+     "file": "books/ibn_qayyim/WabilSayyib.tbook.json.gz",
+     "bytes": 105160,
+     "sha256": "f805b4fac484bccd1ae1a5d891b90b33d4f86bc51be8e1ad8a2f87da4cc4cab0",
+     "installed_bytes": 945918,
+     "entries": 164,
+     "subject": "كتب ابن القيم"
+    },
+    {
+     "id": "book_ibn_qayyim_zadmacad",
+     "slug": "ZadMacad",
+     "title": "زاد المعاد في هدي خير العباد",
+     "file": "books/ibn_qayyim/ZadMacad.tbook.json.gz",
+     "bytes": 1362632,
+     "sha256": "df2d13612a6b228259d4cc36f8dd5804760f7097a82da5751c0bff5036d6e941",
+     "installed_bytes": 12180154,
+     "entries": 1208,
+     "subject": "كتب ابن القيم"
+    }
+   ]
+  },
+  {
+   "id": "ibn_taymiyya",
+   "name": "شيخ الإسلام ابن تيمية",
+   "death": 728,
+   "note": "تقي الدين أحمد بن عبد الحليم الحراني، إمام في العقيدة والفقه والتفسير.",
+   "books": [
+    {
+     "id": "book_ibn_taymiyya_caqidawasitiyya",
+     "slug": "CaqidaWasitiyya",
+     "title": "العقيدة الواسطية: اعتقاد الفرقة الناجية المنصورة إلى قيام الساعة أهل السنة والجماعة",
+     "file": "books/ibn_taymiyya/CaqidaWasitiyya.tbook.json.gz",
+     "bytes": 21207,
+     "sha256": "29683e90929fa2511d9ee14ae069199c747f14850da8e94c23b0cef0b814ce1a",
+     "installed_bytes": 191906,
+     "entries": 426,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_taymiyya_cubudiyya",
+     "slug": "Cubudiyya",
+     "title": "العبودية",
+     "file": "books/ibn_taymiyya/Cubudiyya.tbook.json.gz",
+     "bytes": 45275,
+     "sha256": "4b6fa8fc374e4b3dc8c3993e86a6b69b8b830265255d5003c687d27a87a8133c",
+     "installed_bytes": 376373,
+     "entries": 20,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_taymiyya_iqtidasirat",
+     "slug": "IqtidaSirat",
+     "title": "اقتضاء الصراط المستقيم لمخالفة أصحاب الجحيم",
+     "file": "books/ibn_taymiyya/IqtidaSirat.tbook.json.gz",
+     "bytes": 333684,
+     "sha256": "162be544a62232c3ffca7f8efc1dd33a51b130ba68483736481869091f745019",
+     "installed_bytes": 2858801,
+     "entries": 262,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_taymiyya_siyasasharciyya",
+     "slug": "SiyasaSharciyya",
+     "title": "السياسة الشرعية",
+     "file": "books/ibn_taymiyya/SiyasaSharciyya.tbook.json.gz",
+     "bytes": 74927,
+     "sha256": "5c0aa84248ab5f81ff4b072f4f163ab8c47bb54d061a9e14f694c2099d732b7c",
+     "installed_bytes": 624443,
+     "entries": 30,
+     "subject": "السياسة الشرعية والقضاء"
+    },
+    {
+     "id": "book_ibn_taymiyya_furqanbaynaawliya",
+     "slug": "FurqanBaynaAwliya",
+     "title": "الفرقان بين أولياء الرحمن وأولياء الشيطان",
+     "file": "books/ibn_taymiyya/FurqanBaynaAwliya.tbook.json.gz",
+     "bytes": 76444,
+     "sha256": "c2fd86ae435cf0ef4a685602c83750c74a4195555ef7f17a2e6983fef00ae599",
+     "installed_bytes": 662576,
+     "entries": 151,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_taymiyya_istiqama",
+     "slug": "Istiqama",
+     "title": "الاستقامة",
+     "file": "books/ibn_taymiyya/Istiqama.tbook.json.gz",
+     "bytes": 259374,
+     "sha256": "612d4d2494deed142422668a77d5e48d3e7dbd08b2bbf459cd641687ec55f90d",
+     "installed_bytes": 2257389,
+     "entries": 75,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_taymiyya_iman",
+     "slug": "Iman",
+     "title": "الإيمان",
+     "file": "books/ibn_taymiyya/Iman.tbook.json.gz",
+     "bytes": 9467,
+     "sha256": "ad95a6ca34313972f7b21bf79db8676a9a88ef9e20cf511661f9c1c4fb972c46",
+     "installed_bytes": 76579,
+     "entries": 3,
+     "subject": "كتب الألباني"
+    },
+    {
+     "id": "book_ibn_taymiyya_amrbimacruf",
+     "slug": "AmrBiMacruf",
+     "title": "الأمر بالمعروف والنهي عن المنكر",
+     "file": "books/ibn_taymiyya/AmrBiMacruf.tbook.json.gz",
+     "bytes": 30817,
+     "sha256": "c438bde3ddd794db05f39d8fa57ba1e534a810a85ff58ccd290ed9f62c11d8c2",
+     "installed_bytes": 254707,
+     "entries": 13,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_taymiyya_amradqulub",
+     "slug": "AmradQulub",
+     "title": "أمراض القلب وشفاؤها",
+     "file": "books/ibn_taymiyya/AmradQulub.tbook.json.gz",
+     "bytes": 65502,
+     "sha256": "c45a15b7710dbb85cf35da927d570b764b4e63abaa1bacba56d3056d63a017e4",
+     "installed_bytes": 564500,
+     "entries": 19,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_taymiyya_hisba",
+     "slug": "Hisba",
+     "title": "الحسبة في الإسلام، أو وظيفة الحكومة الإسلامية",
+     "file": "books/ibn_taymiyya/Hisba.tbook.json.gz",
+     "bytes": 31164,
+     "sha256": "5c99f3a71b34abb04adb8bf01d2972006d721900e17fabfe9f03916f213ece94",
+     "installed_bytes": 254804,
+     "entries": 13,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_taymiyya_kalimtayyib",
+     "slug": "KalimTayyib",
+     "title": "الكلم الطيب",
+     "file": "books/ibn_taymiyya/KalimTayyib.tbook.json.gz",
+     "bytes": 29189,
+     "sha256": "5660cc804e3937147882740c5c00a1065789e5d4dda847411b020aa0511ad914",
+     "installed_bytes": 283195,
+     "entries": 315,
+     "subject": "كتب الألباني"
+    },
+    {
+     "id": "book_ibn_taymiyya_tawba",
+     "slug": "Tawba",
+     "title": "التوبة(م)",
+     "file": "books/ibn_taymiyya/Tawba.tbook.json.gz",
+     "bytes": 28137,
+     "sha256": "3d2d23fc212dd016c394aae4590662509a4bce0c9374067e331eaf2d0c466ed2",
+     "installed_bytes": 238339,
+     "entries": 7,
+     "subject": "كتب الأخلاق والسلوك :: مجموعة ابن تيمية :: مجموعة ابن تيمية في التزكية والسلوك"
+    },
+    {
+     "id": "book_ibn_taymiyya_wasiyyakubra",
+     "slug": "WasiyyaKubra",
+     "title": "الوصية الكبرى = رسالة شيخ الإسلام ابن تيمية إلى أتباع عدي بن مسافر الأموي",
+     "file": "books/ibn_taymiyya/WasiyyaKubra.tbook.json.gz",
+     "bytes": 32866,
+     "sha256": "b4607b02b0b95e4ef008190a268d2a87359e26fd887e2847f45573619397e467",
+     "installed_bytes": 273499,
+     "entries": 17,
+     "subject": ""
+    },
+    {
+     "id": "book_ibn_taymiyya_wasiyyasughra",
+     "slug": "WasiyyaSughra",
+     "title": "الوصية الجامعة لخير الدنيا والآخرة",
+     "file": "books/ibn_taymiyya/WasiyyaSughra.tbook.json.gz",
+     "bytes": 7668,
+     "sha256": "555b1e5b394461a2d83d8f7c370660246e7a35a83798c994c83a9c634ac25159",
+     "installed_bytes": 52615,
+     "entries": 2,
+     "subject": ""
+    },
+    {
+     "id": "book_ibn_taymiyya_ziyaratqubur",
+     "slug": "ZiyaratQubur",
+     "title": "زيارة القبور والاستنجاد بالمقبور",
+     "file": "books/ibn_taymiyya/ZiyaratQubur.tbook.json.gz",
+     "bytes": 21704,
+     "sha256": "e88aacf45c305f8df56cf0a785e4f1643e8a4e991d1252fe6e060bea25885178",
+     "installed_bytes": 180613,
+     "entries": 13,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_taymiyya_muqaddimafiusultafsir",
+     "slug": "MuqaddimaFiUsulTafsir",
+     "title": "مقدمة في أصول التفسير",
+     "file": "books/ibn_taymiyya/MuqaddimaFiUsulTafsir.tbook.json.gz",
+     "bytes": 23867,
+     "sha256": "88870173ce189dfb8a9d4ccf8a70097688f11540c3013908ba9c94ff0efaf228",
+     "installed_bytes": 193023,
+     "entries": 11,
+     "subject": "علوم القرآن"
+    },
+    {
+     "id": "book_ibn_taymiyya_risalatadmuriyya",
+     "slug": "RisalaTadmuriyya",
+     "title": "التدمرية: تحقيق الإثبات للأسماء والصفات وحقيقة الجمع بين القدر والشرع",
+     "file": "books/ibn_taymiyya/RisalaTadmuriyya.tbook.json.gz",
+     "bytes": 65759,
+     "sha256": "50870a5b969a005167e83d1dce03d27c7515497b8ef2d61a5fd8aa2c2fbf3ec4",
+     "installed_bytes": 595205,
+     "entries": 149,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_taymiyya_hamawiyyakubra",
+     "slug": "HamawiyyaKubra",
+     "title": "الفتوى الحموية الكبرى",
+     "file": "books/ibn_taymiyya/HamawiyyaKubra.tbook.json.gz",
+     "bytes": 60730,
+     "sha256": "f773fd7ab9608452aaa6708987fe8582e058e75ca975c4c218d26114172d8517",
+     "installed_bytes": 529793,
+     "entries": 151,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_taymiyya_rafcmalam",
+     "slug": "RafcMalam",
+     "title": "رفع الملام عن الأئمة الأعلام",
+     "file": "books/ibn_taymiyya/RafcMalam.tbook.json.gz",
+     "bytes": 30265,
+     "sha256": "f5ae9c5acdc0fdf802128d33b1e1be7112fc705d2c3d4a07942bc40ccc43f1da",
+     "installed_bytes": 250580,
+     "entries": 10,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_taymiyya_qacidajalila",
+     "slug": "QacidaJalila",
+     "title": "قاعدة جليلة في التوسل والوسيلة",
+     "file": "books/ibn_taymiyya/QacidaJalila.tbook.json.gz",
+     "bytes": 169385,
+     "sha256": "c4928bd4b0bf9f16db121a115503d7cd2d70eb118f40b9873e88c51fcdd66423",
+     "installed_bytes": 1485816,
+     "entries": 995,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_taymiyya_tuhfaciraqiyya",
+     "slug": "TuhfaCiraqiyya",
+     "title": "التحفة العراقية في الأعمال القلبية",
+     "file": "books/ibn_taymiyya/TuhfaCiraqiyya.tbook.json.gz",
+     "bytes": 40093,
+     "sha256": "463c81c6013613db7c0b7a8fd02e1173130565e598326eccd617bb46ccefa49e",
+     "installed_bytes": 347208,
+     "entries": 12,
+     "subject": "كتب ابن تيمية"
+    },
+    {
+     "id": "book_ibn_taymiyya_zuhdwawarac",
+     "slug": "ZuhdWaWarac",
+     "title": "الزهد والورع والعبادة",
+     "file": "books/ibn_taymiyya/ZuhdWaWarac.tbook.json.gz",
+     "bytes": 84492,
+     "sha256": "63bdec1ba31ba54df2a8584edc13e1600afbbe3080712c04e03465e87a0c9dfb",
+     "installed_bytes": 741650,
+     "entries": 25,
+     "subject": "كتب ابن تيمية"
+    }
+   ]
+  },
+  {
+   "id": "ibn_kathir",
+   "name": "ابن كثير",
+   "death": 774,
+   "note": "الحافظ عماد الدين إسماعيل بن عمر، صاحب التفسير والبداية والنهاية.",
+   "books": [
+    {
+     "id": "book_ibn_kathir_qisasanbiya",
+     "slug": "QisasAnbiya",
+     "title": "قصص الأنبياء",
+     "file": "books/ibn_kathir/QisasAnbiya.tbook.json.gz",
+     "bytes": 426475,
+     "sha256": "1b05ca2ea26414b0ae5037123bffef4be7615a9b1ae001947bd07ce2a85d5b69",
+     "installed_bytes": 3673122,
+     "entries": 134,
+     "subject": "السيرة والشمائل"
+    },
+    {
+     "id": "book_ibn_kathir_fusulminsira",
+     "slug": "FusulMinSira",
+     "title": "الفصول في السيرة",
+     "file": "books/ibn_kathir/FusulMinSira.tbook.json.gz",
+     "bytes": 95025,
+     "sha256": "e2eadc927f8fd3a10014b7339a049f19433deec4811ce7bb01316f8d668f723f",
+     "installed_bytes": 825233,
+     "entries": 97,
+     "subject": "السيرة والشمائل"
+    },
+    {
+     "id": "book_ibn_kathir_fadailquran",
+     "slug": "FadailQuran",
+     "title": "فضائل القرآن",
+     "file": "books/ibn_kathir/FadailQuran.tbook.json.gz",
+     "bytes": 85419,
+     "sha256": "7798d2e3395c8a14d88aa849ab9806090cbd0996d4c5643477d90d19e50152fd",
+     "installed_bytes": 746999,
+     "entries": 63,
+     "subject": "علوم القرآن"
+    },
+    {
+     "id": "book_ibn_kathir_nihayafifitan",
+     "slug": "NihayaFiFitan",
+     "title": "النهاية في الفتن والملاحم",
+     "file": "books/ibn_kathir/NihayaFiFitan.tbook.json.gz",
+     "bytes": 356114,
+     "sha256": "8aea4c185d57cea02d953b46774165ccd3cd8a224940038b6dc7f97a62974e88",
+     "installed_bytes": 3415944,
+     "entries": 418,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_ibn_kathir_mucjizatnabi",
+     "slug": "MucjizatNabi",
+     "title": "معجزات النبي ﷺ",
+     "file": "books/ibn_kathir/MucjizatNabi.tbook.json.gz",
+     "bytes": 238771,
+     "sha256": "a63a92e276e820ddedfd2430641f3c1c3b32a707dcfe1d231de7066112eb84ff",
+     "installed_bytes": 2182037,
+     "entries": 64,
+     "subject": ""
+    },
+    {
+     "id": "book_ibn_kathir_shucabiman",
+     "slug": "ShucabIman",
+     "title": "شعب الإيمان",
+     "file": "books/ibn_kathir/ShucabIman.tbook.json.gz",
+     "bytes": 5015,
+     "sha256": "f8424ab065d0544f3c474f28f1d3bf119173508cc4fe2076ad9b22e610b1cea8",
+     "installed_bytes": 40431,
+     "entries": 1,
+     "subject": ""
+    }
+   ]
+  },
+  {
+   "id": "ibn_rajab",
+   "name": "ابن رجب الحنبلي",
+   "death": 795,
+   "note": "زين الدين عبد الرحمن بن أحمد، صاحب جامع العلوم والحكم ولطائف المعارف.",
+   "books": [
+    {
+     "id": "book_ibn_rajab_jamicculumwahikam",
+     "slug": "JamicCulumWaHikam",
+     "title": "جامع العلوم والحكم في شرح خمسين حديثا من جوامع الكلم",
+     "file": "books/ibn_rajab/JamicCulumWaHikam.tbook.json.gz",
+     "bytes": 446337,
+     "sha256": "269e9bdbd522749cc868195a8796bfbecfc940edd44ae77ca735e82e7c98a277",
+     "installed_bytes": 4013996,
+     "entries": 123,
+     "subject": "شروح الحديث"
+    },
+    {
+     "id": "book_ibn_rajab_lataifmacarif",
+     "slug": "LataifMacarif",
+     "title": "لطائف المعارف فيما لمواسم العام من الوظائف",
+     "file": "books/ibn_rajab/LataifMacarif.tbook.json.gz",
+     "bytes": 283167,
+     "sha256": "8d799fe72c73543b9803c7c5c619c1145e54caf5d9e43f3f3ffd9e883ca69828",
+     "installed_bytes": 2417844,
+     "entries": 74,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_ibn_rajab_ahwalqubur",
+     "slug": "AhwalQubur",
+     "title": "أهوال القبور",
+     "file": "books/ibn_rajab/AhwalQubur.tbook.json.gz",
+     "bytes": 99048,
+     "sha256": "8d50c8562d439d87b2d040266af797d19d8751426f6a66ba43f3786fd55291c1",
+     "installed_bytes": 872414,
+     "entries": 43,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_ibn_rajab_takhwifminnar",
+     "slug": "TakhwifMinNar",
+     "title": "التخويف من النار والتعريف بحال دار البوار",
+     "file": "books/ibn_rajab/TakhwifMinNar.tbook.json.gz",
+     "bytes": 114153,
+     "sha256": "7f67492a855067957a677fa9593bdb34c6049557690cd59a54e61bb923b843cd",
+     "installed_bytes": 1059828,
+     "entries": 86,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_ibn_rajab_fadlcilmsalaf",
+     "slug": "FadlCilmSalaf",
+     "title": "فضل علم السلف على الخلف",
+     "file": "books/ibn_rajab/FadlCilmSalaf.tbook.json.gz",
+     "bytes": 16448,
+     "sha256": "78cae23b1e84e0742c1530a3363dcc219c7950e93e3c2c513c5ba494b87cef8b",
+     "installed_bytes": 129014,
+     "entries": 5,
+     "subject": "الرقاق والآداب والأذكار - مرقم آليا"
+    },
+    {
+     "id": "book_ibn_rajab_kashfkurba",
+     "slug": "KashfKurba",
+     "title": "كشف الكربة في وصف أهل الغربة (وهو مطبوع ضمن مجموع رسائل الحافظ ابن رجب الحنبلي)",
+     "file": "books/ibn_rajab/KashfKurba.tbook.json.gz",
+     "bytes": 11008,
+     "sha256": "fec1a13b614b72ee3a9dcfd8a88b74137549b1e56e45ac30e8ff27b51bb29207",
+     "installed_bytes": 84433,
+     "entries": 8,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_ibn_rajab_nuriqtibas",
+     "slug": "NurIqtibas",
+     "title": "نور الاقتباس في مشكاة وصية النبي صلى الله عليه وسلم لابن عباس",
+     "file": "books/ibn_rajab/NurIqtibas.tbook.json.gz",
+     "bytes": 42984,
+     "sha256": "2852c5f16f86acfb78a0de99235d2231186cfa46c4ffb9a68c9a1cb450bbf7af",
+     "installed_bytes": 340494,
+     "entries": 18,
+     "subject": ""
+    },
+    {
+     "id": "book_ibn_rajab_ikhtiyarula",
+     "slug": "IkhtiyarUla",
+     "title": "اختيار الأولى في شرح حديث اختصام الملأ الأعلى المؤلف: زين الدين عبد الرحمن بن أحمد بن رجب بن الحسن، السلامي، البغدادي، ثم الدمشقي، الحنبلي (المتوفى: 795هـ)",
+     "file": "books/ibn_rajab/IkhtiyarUla.tbook.json.gz",
+     "bytes": 41087,
+     "sha256": "37c5251abcfda7d27d1021cd6eb94978662f335df3a46336a16e49213132510d",
+     "installed_bytes": 328409,
+     "entries": 14,
+     "subject": "شروح الحديث"
+    },
+    {
+     "id": "book_ibn_rajab_farqbaynanasihawatacyir",
+     "slug": "FarqBaynaNasihaWaTacyir",
+     "title": "الفرق بين النصيحة والتعيير",
+     "file": "books/ibn_rajab/FarqBaynaNasihaWaTacyir.tbook.json.gz",
+     "bytes": 9133,
+     "sha256": "169eb2a52c4d6a285be93bdba4cbc1be7d96f4624321b0862673ecd2f2decb5e",
+     "installed_bytes": 65634,
+     "entries": 7,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_ibn_rajab_asbabmaghfira",
+     "slug": "AsbabMaghfira",
+     "title": "أسباب المغفرة",
+     "file": "books/ibn_rajab/AsbabMaghfira.tbook.json.gz",
+     "bytes": 9513,
+     "sha256": "f082a65df423e95ab0adc6c14e9eb5887ef7b3f81e3bb9e55a6ed7a59f108d27",
+     "installed_bytes": 76960,
+     "entries": 26,
+     "subject": "الرقاق والآداب والأذكار - مرقم آليا"
+    },
+    {
+     "id": "book_ibn_rajab_sharhhadithlabbayka",
+     "slug": "SharhHadithLabbayka",
+     "title": "شرح حديث لبيك اللهم لبيك",
+     "file": "books/ibn_rajab/SharhHadithLabbayka.tbook.json.gz",
+     "bytes": 28527,
+     "sha256": "01cca9a6713b73db5e71afe25aba1f37ead404ca1b6754ad0ff915646c9ab316",
+     "installed_bytes": 227418,
+     "entries": 9,
+     "subject": "شروح الحديث"
+    },
+    {
+     "id": "book_ibn_rajab_tawhid",
+     "slug": "Tawhid",
+     "title": "كتاب التوحيد",
+     "file": "books/ibn_rajab/Tawhid.tbook.json.gz",
+     "bytes": 16588,
+     "sha256": "53a08e2787d47a1371ce3749a850c43c77b50e44dafe2dc3c310382cd411269f",
+     "installed_bytes": 144625,
+     "entries": 5,
+     "subject": ""
+    },
+    {
+     "id": "book_ibn_rajab_tasliyatnufusnisa",
+     "slug": "TasliyatNufusNisa",
+     "title": "تسلية نفوس النساء والرجال عند فقد الأطفال",
+     "file": "books/ibn_rajab/TasliyatNufusNisa.tbook.json.gz",
+     "bytes": 6831,
+     "sha256": "c4f3776a68b9a6f63d6bc4fea04e45f68b7c341c823cff6a174ff2676ac43856",
+     "installed_bytes": 48312,
+     "entries": 2,
+     "subject": "الرقاق والآداب والأذكار - مرقم آليا"
+    },
+    {
+     "id": "book_ibn_rajab_rawaictafsirfatiha",
+     "slug": "RawaicTafsirFatiha",
+     "title": "تفسير سورة الفاتحة لابن رجب",
+     "file": "books/ibn_rajab/RawaicTafsirFatiha.tbook.json.gz",
+     "bytes": 15698,
+     "sha256": "5068cca5d643fc5ca2085fafb7a14392628781919f9bc082da44f529f2812baa",
+     "installed_bytes": 131355,
+     "entries": 9,
+     "subject": ""
+    }
+   ]
+  },
+  {
+   "id": "nawawi",
+   "name": "الإمام النووي",
+   "death": 676,
+   "note": "يحيى بن شرف النووي، صاحب رياض الصالحين والأذكار والأربعين.",
+   "books": [
+    {
+     "id": "book_nawawi_riyadsalihin",
+     "slug": "RiyadSalihin",
+     "title": "رياض الصالحين",
+     "file": "books/nawawi/RiyadSalihin.tbook.json.gz",
+     "bytes": 270433,
+     "sha256": "8b04521ad4bf5d6a6b7f3c6c81b81000bb49fadb9d471f76cc88620484bc3264",
+     "installed_bytes": 2608865,
+     "entries": 381,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_nawawi_adhkar",
+     "slug": "Adhkar",
+     "title": "الأذكار",
+     "file": "books/nawawi/Adhkar.tbook.json.gz",
+     "bytes": 262178,
+     "sha256": "bca6eceff3effc62ead5820ba836cb4d2b748c4c25303c14bbb30d495289a2f3",
+     "installed_bytes": 2540962,
+     "entries": 1431,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_nawawi_arbacunanawawiyya",
+     "slug": "ArbacunaNawawiyya",
+     "title": "الأربعون النووية",
+     "file": "books/nawawi/ArbacunaNawawiyya.tbook.json.gz",
+     "bytes": 9187,
+     "sha256": "ca2dae152514360a5e4de0cba8e47de34496fc480438ace6b1679c2d13f7ec95",
+     "installed_bytes": 81767,
+     "entries": 45,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_nawawi_tibyan",
+     "slug": "Tibyan",
+     "title": "التبيان في آداب حملة القرآن",
+     "file": "books/nawawi/Tibyan.tbook.json.gz",
+     "bytes": 59480,
+     "sha256": "15bd1992bd9b0a0fe854cb112ccffaf47c9e49fe75ab019929b7a244da0aa395",
+     "installed_bytes": 528567,
+     "entries": 166,
+     "subject": "علوم القرآن"
+    },
+    {
+     "id": "book_nawawi_bustancarifin",
+     "slug": "BustanCarifin",
+     "title": "بستان العارفين",
+     "file": "books/nawawi/BustanCarifin.tbook.json.gz",
+     "bytes": 41807,
+     "sha256": "35276c8a31d690a30c65058e7aa7120e8526bc2d0ec79683518a4e48a9bcc3fc",
+     "installed_bytes": 361570,
+     "entries": 13,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_nawawi_taqrib",
+     "slug": "Taqrib",
+     "title": "التقريب والتيسير لمعرفة سنن البشير النذير في أصول الحديث",
+     "file": "books/nawawi/Taqrib.tbook.json.gz",
+     "bytes": 45524,
+     "sha256": "453b27ddc6a73c78a0751acd38103b6ead8a5fa7cc4040224ab5eff858c1778d",
+     "installed_bytes": 393052,
+     "entries": 67,
+     "subject": "علوم الحديث"
+    }
+   ]
+  },
+  {
+   "id": "dhahabi",
+   "name": "الحافظ الذهبي",
+   "death": 748,
+   "note": "شمس الدين محمد بن أحمد، مؤرخ الإسلام وناقد الرجال.",
+   "books": [
+    {
+     "id": "book_dhahabi_kabair",
+     "slug": "Kabair",
+     "title": "الكبائر",
+     "file": "books/dhahabi/Kabair.tbook.json.gz",
+     "bytes": 124867,
+     "sha256": "6e8a3b400da6d222d038ab817e8b78bce2733f84b8a8d1c373de6998f5693ae5",
+     "installed_bytes": 1107381,
+     "entries": 153,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_dhahabi_tibbnabawi",
+     "slug": "TibbNabawi",
+     "title": "الطب النبوي وبآخره فصل في السماع",
+     "file": "books/dhahabi/TibbNabawi.tbook.json.gz",
+     "bytes": 98022,
+     "sha256": "46de77e0d9ee405e53dc690084ad10796fb2f983a48e9dfbd418f8efb8cdfddf",
+     "installed_bytes": 823946,
+     "entries": 100,
+     "subject": ""
+    },
+    {
+     "id": "book_dhahabi_mukhtasarculuww",
+     "slug": "MukhtasarCuluww",
+     "title": "مختصر العلو للعلي العظيم للذهبي",
+     "file": "books/dhahabi/MukhtasarCuluww.tbook.json.gz",
+     "bytes": 124182,
+     "sha256": "bfc67536896ef282e5eb61662ef20849ccd2468409a5a7b726d08f1b9a339b5f",
+     "installed_bytes": 1046361,
+     "entries": 30,
+     "subject": "كتب الألباني"
+    },
+    {
+     "id": "book_dhahabi_zaghlcilm",
+     "slug": "ZaghlCilm",
+     "title": "زغل العلم",
+     "file": "books/dhahabi/ZaghlCilm.tbook.json.gz",
+     "bytes": 15912,
+     "sha256": "b00e3bb78d6ade709d701a445e2d6d70b3c914bfc00c67d691cdeeb35ad31c59",
+     "installed_bytes": 111863,
+     "entries": 59,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_dhahabi_tarjamatibntaymiyya",
+     "slug": "TarjamatIbnTaymiyya",
+     "title": "ثلاث تراجم نفيسة للأئمة الأعلام ابن تيمية والحافظ علم الدين البزرالي والحافظ جمال الدين المزي",
+     "file": "books/dhahabi/TarjamatIbnTaymiyya.tbook.json.gz",
+     "bytes": 4059,
+     "sha256": "76c34f4b5f7d2e5b34a8dd2f1d3cfe043ce1cc73d63acbcc0c3d1ae00b634592",
+     "installed_bytes": 23817,
+     "entries": 1,
+     "subject": "التراجم والطبقات"
+    }
+   ]
+  },
+  {
+   "id": "ibn_jawzi",
+   "name": "ابن الجوزي",
+   "death": 597,
+   "note": "أبو الفرج عبد الرحمن بن علي، الواعظ المؤرخ، صاحب صيد الخاطر وتلبيس إبليس.",
+   "books": [
+    {
+     "id": "book_ibn_jawzi_saydkhatir",
+     "slug": "SaydKhatir",
+     "title": "صيد الخاطر",
+     "file": "books/ibn_jawzi/SaydKhatir.tbook.json.gz",
+     "bytes": 364482,
+     "sha256": "f4ce2535e50142f537ad18a33784e23c0c1118a0d58a45509c1deedefe395460",
+     "installed_bytes": 2744942,
+     "entries": 2168,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_ibn_jawzi_talbisiblis",
+     "slug": "TalbisIblis",
+     "title": "تلبيس إبليس",
+     "file": "books/ibn_jawzi/TalbisIblis.tbook.json.gz",
+     "bytes": 313928,
+     "sha256": "db0eaab8febd8ba3ff4f9ff9ebcdff1e57096e9c3cc7e4222d45f2f0c98d97e8",
+     "installed_bytes": 2656269,
+     "entries": 118,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_ibn_jawzi_minhajqasidin",
+     "slug": "MinhajQasidin",
+     "title": "منهاج القاصدين",
+     "file": "books/ibn_jawzi/MinhajQasidin.tbook.json.gz",
+     "bytes": 1011261,
+     "sha256": "f29474e75217c3f0dbf54eea486459370352a616873a5c8fec7327b746a904ac",
+     "installed_bytes": 8223056,
+     "entries": 246,
+     "subject": ""
+    },
+    {
+     "id": "book_ibn_jawzi_birrwalidayn",
+     "slug": "BirrWalidayn",
+     "title": "بر الوالدين",
+     "file": "books/ibn_jawzi/BirrWalidayn.tbook.json.gz",
+     "bytes": 18257,
+     "sha256": "6df6044d14c519da57912bd15fc5537659472ee9b2e0f3152c239d40ca6addca",
+     "installed_bytes": 150011,
+     "entries": 25,
+     "subject": "الرقاق والآداب والأذكار - مرقم آليا"
+    },
+    {
+     "id": "book_ibn_jawzi_dhammhawa",
+     "slug": "DhammHawa",
+     "title": "ذم الهوى",
+     "file": "books/ibn_jawzi/DhammHawa.tbook.json.gz",
+     "bytes": 335515,
+     "sha256": "e7c1c3c682e724aa551d7b7f7e9341ca9f29323f4dac7596d331df85ac6b8dcb",
+     "installed_bytes": 2944823,
+     "entries": 172,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_ibn_jawzi_lataif",
+     "slug": "Lataif",
+     "title": "اللطائف",
+     "file": "books/ibn_jawzi/Lataif.tbook.json.gz",
+     "bytes": 56207,
+     "sha256": "c04dd1c16b2750c719d8645751ee42723d86c09f221a18533589d5b11b2684fa",
+     "installed_bytes": 380692,
+     "entries": 51,
+     "subject": "الرقاق والآداب والأذكار - مرقم آليا"
+    },
+    {
+     "id": "book_ibn_jawzi_tanbihnaim",
+     "slug": "TanbihNaim",
+     "title": "تنبيه النائم الغمر على مواسم العمر",
+     "file": "books/ibn_jawzi/TanbihNaim.tbook.json.gz",
+     "bytes": 7918,
+     "sha256": "d6b282e83591b2ccddc0551e93abd9cd261050b6f48348879dca6cbd1bbef0ad",
+     "installed_bytes": 51174,
+     "entries": 10,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_ibn_jawzi_bahrdumuc",
+     "slug": "BahrDumuc",
+     "title": "بحر الدموع",
+     "file": "books/ibn_jawzi/BahrDumuc.tbook.json.gz",
+     "bytes": 84552,
+     "sha256": "7d4fd684666d7214a12bd187f1a751e4c744d7feaca917f63f32cf94ab9998ce",
+     "installed_bytes": 644668,
+     "entries": 37,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_ibn_jawzi_hathth",
+     "slug": "Hathth",
+     "title": "الحث على حفظ العلم وذكر كبار الحفاظ",
+     "file": "books/ibn_jawzi/Hathth.tbook.json.gz",
+     "bytes": 22011,
+     "sha256": "892eff6adda0b2caff8fab302fe4345ddfccc61c625a2a10423e90e743b6370d",
+     "installed_bytes": 192757,
+     "entries": 90,
+     "subject": "الرقاق والآداب والأذكار"
+    },
+    {
+     "id": "book_ibn_jawzi_wafabiahwalmustafa",
+     "slug": "WafaBiAhwalMustafa",
+     "title": "الوفا بأحوال المصطفى",
+     "file": "books/ibn_jawzi/WafaBiAhwalMustafa.tbook.json.gz",
+     "bytes": 310586,
+     "sha256": "10d2c02a17dfc45cddbb7472337d162da4f17d5828cdfe2a4973ba7d6eb0b4f7",
+     "installed_bytes": 2949740,
+     "entries": 91,
+     "subject": "سيرة النبي صلى الله عليه وسلم :: كتب سيرة النبي صلى الله عليه وسلم وأصحابه"
+    }
+   ]
+  },
+  {
+   "id": "ibn_hajar",
+   "name": "ابن حجر العسقلاني",
+   "death": 852,
+   "note": "شهاب الدين أحمد بن علي، أمير المؤمنين في الحديث، صاحب فتح الباري وبلوغ المرام.",
+   "books": [
+    {
+     "id": "book_ibn_hajar_bulughmaram",
+     "slug": "BulughMaram",
+     "title": "بلوغ المرام من أدلة الأحكام",
+     "file": "books/ibn_hajar/BulughMaram.tbook.json.gz",
+     "bytes": 122869,
+     "sha256": "02b9a7a33ed39aa3d6f053d86b4d63c3e13cb71301de157f852af9d1a3570d4b",
+     "installed_bytes": 1341760,
+     "entries": 1881,
+     "subject": "فقه عام"
+    },
+    {
+     "id": "book_ibn_hajar_nukhbatfikar",
+     "slug": "NukhbatFikar",
+     "title": "نخبة الفكر في مصطلح أهل الأثر",
+     "file": "books/ibn_hajar/NukhbatFikar.tbook.json.gz",
+     "bytes": 7538,
+     "sha256": "8e02833ea40ca27633ba119745a0c4ec0313056b7c56ad4d5dae5043fd0bf49f",
+     "installed_bytes": 50956,
+     "entries": 26,
+     "subject": "علوم الحديث"
+    },
+    {
+     "id": "book_ibn_hajar_nuzhatnazar",
+     "slug": "NuzhatNazar",
+     "title": "نزهة النظر في توضيح نخبة الفكر في مصطلح أهل الأثر",
+     "file": "books/ibn_hajar/NuzhatNazar.tbook.json.gz",
+     "bytes": 50619,
+     "sha256": "9af5bb075c2c8c7a226a13a0170713d9a9c2314c1067aa569780ad4951d9b42f",
+     "installed_bytes": 388737,
+     "entries": 84,
+     "subject": "علوم الحديث"
+    },
+    {
+     "id": "book_ibn_hajar_khisalmukaffira",
+     "slug": "KhisalMukaffira",
+     "title": "الخصال المكفرة للذنوب المتقدمة والمتأخرة",
+     "file": "books/ibn_hajar/KhisalMukaffira.tbook.json.gz",
+     "bytes": 28281,
+     "sha256": "be49811d5b6a1de1b36397d24e1ee1360170d91d6395d036af82486892f87f46",
+     "installed_bytes": 251660,
+     "entries": 7,
+     "subject": ""
+    }
+   ]
+  },
+  {
+   "id": "ibn_abdulwahhab",
+   "name": "محمد بن عبد الوهاب",
+   "death": 1206,
+   "note": "شيخ الإسلام المجدد، صاحب كتاب التوحيد والأصول الثلاثة وكشف الشبهات.",
+   "books": [
+    {
+     "id": "book_ibn_abdulwahhab_tawhid",
+     "slug": "Tawhid",
+     "title": "كتاب التوحيد",
+     "file": "books/ibn_abdulwahhab/Tawhid.tbook.json.gz",
+     "bytes": 38554,
+     "sha256": "a9597b96cffeb3b7c0d0d2ae838025b43d17f16e217f884f39a4a8f952b60bbd",
+     "installed_bytes": 356054,
+     "entries": 67,
+     "subject": "العقيدة"
+    },
+    {
+     "id": "book_ibn_abdulwahhab_thalathatusul",
+     "slug": "ThalathatUsul",
+     "title": "ثلاثة الأصول وأدلتها - وشروط الصلاة - والقواعد الأربع",
+     "file": "books/ibn_abdulwahhab/ThalathatUsul.tbook.json.gz",
+     "bytes": 16687,
+     "sha256": "2ef57cecd7331b036cf22b30ae30b1d964ce2351e2ad96d9dad4cfaf71f13941",
+     "installed_bytes": 137379,
+     "entries": 16,
+     "subject": "العقيدة"
+    },
+    {
+     "id": "book_ibn_abdulwahhab_kashfshubuhat",
+     "slug": "KashfShubuhat",
+     "title": "كشف الشبهات",
+     "file": "books/ibn_abdulwahhab/KashfShubuhat.tbook.json.gz",
+     "bytes": 13975,
+     "sha256": "f98d999c65842373858a6ce785b36992e3d23d465b9120b2ce0230f156d9253d",
+     "installed_bytes": 121686,
+     "entries": 16,
+     "subject": "العقيدة"
+    },
+    {
+     "id": "book_ibn_abdulwahhab_qawacidarbaca",
+     "slug": "QawacidArbaca",
+     "title": "القواعد الأربع",
+     "file": "books/ibn_abdulwahhab/QawacidArbaca.tbook.json.gz",
+     "bytes": 2427,
+     "sha256": "5cb53e0f98b73d87e45de30891a84ba2f80144ad8db6327de26d9e2eddd793d6",
+     "installed_bytes": 15232,
+     "entries": 5,
+     "subject": "العقيدة"
+    },
+    {
+     "id": "book_ibn_abdulwahhab_masailjahiliyya",
+     "slug": "MasailJahiliyya",
+     "title": "مسائل الجاهلية (الأصل) دون زيادات محمود شكري الألوسي",
+     "file": "books/ibn_abdulwahhab/MasailJahiliyya.tbook.json.gz",
+     "bytes": 7041,
+     "sha256": "cf29eec8d804f9a6655f6b7e8878fd01979c8a730f7f5d7f405e6576e49e6bb7",
+     "installed_bytes": 68428,
+     "entries": 76,
+     "subject": "العقيدة"
+    },
+    {
+     "id": "book_ibn_abdulwahhab_usuliman",
+     "slug": "UsulIman",
+     "title": "أصول الإيمان",
+     "file": "books/ibn_abdulwahhab/UsulIman.tbook.json.gz",
+     "bytes": 70178,
+     "sha256": "5734f49d0d0d8d0b2a77c794e6f82647a341993b51f2595c2bfda0baacefc316",
+     "installed_bytes": 605745,
+     "entries": 175,
+     "subject": "العقيدة"
+    },
+    {
+     "id": "book_ibn_abdulwahhab_fadlislam",
+     "slug": "FadlIslam",
+     "title": "فضل الإسلام",
+     "file": "books/ibn_abdulwahhab/FadlIslam.tbook.json.gz",
+     "bytes": 9189,
+     "sha256": "bf389f4d470ba5726c218f41164601d858350fff85cd3b467e9cc48f63285cdf",
+     "installed_bytes": 71867,
+     "entries": 14,
+     "subject": "العقيدة"
+    },
+    {
+     "id": "book_ibn_abdulwahhab_shurutsalat",
+     "slug": "ShurutSalat",
+     "title": "شروط الصلاة وأركانها وواجباتها",
+     "file": "books/ibn_abdulwahhab/ShurutSalat.tbook.json.gz",
+     "bytes": 5149,
+     "sha256": "7fab75cf04c6761abcec5f73aa6401231962945006e7c1e99c0df0aabca733b0",
+     "installed_bytes": 35450,
+     "entries": 4,
+     "subject": "بحوث ومسائل"
+    },
+    {
+     "id": "book_ibn_abdulwahhab_adabmashyilasalat",
+     "slug": "AdabMashyIlaSalat",
+     "title": "آداب المشي إلى الصلاة",
+     "file": "books/ibn_abdulwahhab/AdabMashyIlaSalat.tbook.json.gz",
+     "bytes": 26317,
+     "sha256": "09ef72167933885b99c2e2da6ea07adafddd4fbfe171dfc7054b1dce222e8b44",
+     "installed_bytes": 205766,
+     "entries": 21,
+     "subject": "فقه حنبلي"
+    },
+    {
+     "id": "book_ibn_abdulwahhab_kabair",
+     "slug": "Kabair",
+     "title": "الكبائر",
+     "file": "books/ibn_abdulwahhab/Kabair.tbook.json.gz",
+     "bytes": 98602,
+     "sha256": "700af991d99b4f54d8e69e550ab7eebafdb2ef5f8fdc7ca12e9c68dae20229ee",
+     "installed_bytes": 833065,
+     "entries": 395,
+     "subject": "بحوث ومسائل"
+    },
+    {
+     "id": "book_ibn_abdulwahhab_mukhtasarsira",
+     "slug": "MukhtasarSira",
+     "title": "مختصر سيرة الرسول صلى الله عليه وسلم",
+     "file": "books/ibn_abdulwahhab/MukhtasarSira.tbook.json.gz",
+     "bytes": 165645,
+     "sha256": "f5e228b80f6b7f859fbb3f5a634142dcb85a07cf1b86ff9efd61efc3d2a0d319",
+     "installed_bytes": 1355470,
+     "entries": 192,
+     "subject": "السيرة والشمائل"
+    },
+    {
+     "id": "book_ibn_abdulwahhab_fadailquran",
+     "slug": "FadailQuran",
+     "title": "فضائل القرآن",
+     "file": "books/ibn_abdulwahhab/FadailQuran.tbook.json.gz",
+     "bytes": 8676,
+     "sha256": "f5072472bd303c806cc8966109fe0600500a1d8aac2a0b3f21d4b2aeee529669",
+     "installed_bytes": 67738,
+     "entries": 19,
+     "subject": "علوم القرآن"
+    },
+    {
+     "id": "book_ibn_abdulwahhab_macnalailahaillallah",
+     "slug": "MacnaLaIlahaIllaLlah",
+     "title": "رسالة لشيخ الإسلام محمد بن عبد الوهاب يجيب فيها عن سؤال حول معنى لا إله إلا الله",
+     "file": "books/ibn_abdulwahhab/MacnaLaIlahaIllaLlah.tbook.json.gz",
+     "bytes": 3477,
+     "sha256": "4cad56989fc961773c5e985aada10c242f1f6db6cdea8122736797709422e8af",
+     "installed_bytes": 24710,
+     "entries": 4,
+     "subject": "العقيدة - مرقم آليا"
+    },
+    {
+     "id": "book_ibn_abdulwahhab_usuldin",
+     "slug": "UsulDin",
+     "title": "أصول الدين الإسلامي مع قواعده الأربع",
+     "file": "books/ibn_abdulwahhab/UsulDin.tbook.json.gz",
+     "bytes": 13023,
+     "sha256": "a2ad8957bb5ee17cece8fb069d990f84929bbe5ebc1f828ac60848d074b8b85e",
+     "installed_bytes": 113095,
+     "entries": 21,
+     "subject": "العقيدة"
+    },
+    {
+     "id": "book_ibn_abdulwahhab_majmucatrasailfitawhid",
+     "slug": "MajmucatRasailFiTawhid",
+     "title": "مجموعة رسائل في التوحيد والإيمان",
+     "file": "books/ibn_abdulwahhab/MajmucatRasailFiTawhid.tbook.json.gz",
+     "bytes": 22851,
+     "sha256": "e4ac7a3ba1ba58dff50de2e05acc1ebe9016104c56693ac5ef43eef65f65c40a",
+     "installed_bytes": 198873,
+     "entries": 15,
+     "subject": "العقيدة"
+    }
+   ]
+  },
+  {
+   "id": "ibn_abi_dunya",
+   "name": "ابن أبي الدنيا",
+   "death": 281,
+   "note": "أبو بكر عبد الله بن محمد، صاحب الرسائل في الزهد والرقائق والأخلاق.",
+   "books": [
+    {
+     "id": "book_ibn_abi_dunya_dhammdunya",
+     "slug": "DhammDunya",
+     "title": "ذم الدنيا",
+     "file": "books/ibn_abi_dunya/DhammDunya.tbook.json.gz",
+     "bytes": 71908,
+     "sha256": "bbb5b2c509fcca7603ef8578035e05d95922894a6eafb25cc133efee42a3abf9",
+     "installed_bytes": 595735,
+     "entries": 19,
+     "subject": "كتب ابن أبي الدنيا"
+    },
+    {
+     "id": "book_ibn_abi_dunya_muhasabatnafs",
+     "slug": "MuhasabatNafs",
+     "title": "محاسبة النفس لابن أبي الدنيا",
+     "file": "books/ibn_abi_dunya/MuhasabatNafs.tbook.json.gz",
+     "bytes": 23707,
+     "sha256": "136d1dbda270f4a433ee60b3f5d5c483a5ef03fbc9183bf652cb9007d1a19164",
+     "installed_bytes": 193857,
+     "entries": 9,
+     "subject": "كتب ابن أبي الدنيا"
+    },
+    {
+     "id": "book_ibn_abi_dunya_sabr",
+     "slug": "Sabr",
+     "title": "الصبر والثواب عليه",
+     "file": "books/ibn_abi_dunya/Sabr.tbook.json.gz",
+     "bytes": 32282,
+     "sha256": "686d3a7a372123d22b55ed9457c743b98bad016e180e16d63005df88966e6202",
+     "installed_bytes": 264103,
+     "entries": 8,
+     "subject": "كتب ابن أبي الدنيا"
+    },
+    {
+     "id": "book_ibn_abi_dunya_shukr",
+     "slug": "Shukr",
+     "title": "الشكر",
+     "file": "books/ibn_abi_dunya/Shukr.tbook.json.gz",
+     "bytes": 24953,
+     "sha256": "908c37441092913acd3e985aa91c55831d6da0f5e535d0a95dda173bd630e67e",
+     "installed_bytes": 216145,
+     "entries": 7,
+     "subject": "كتب ابن أبي الدنيا :: كتب الأخلاق والسلوك :: مجموعة ابن أبي الدنيا"
+    },
+    {
+     "id": "book_ibn_abi_dunya_tawba",
+     "slug": "Tawba",
+     "title": "كتاب التوبة.",
+     "file": "books/ibn_abi_dunya/Tawba.tbook.json.gz",
+     "bytes": 28483,
+     "sha256": "7a53767b92a397066c2b97ac0bf4d0cee5ef9c12f4331eea5634db9bb1bfa2d4",
+     "installed_bytes": 242770,
+     "entries": 144,
+     "subject": "كتب ابن أبي الدنيا"
+    },
+    {
+     "id": "book_ibn_abi_dunya_yaqin",
+     "slug": "Yaqin",
+     "title": "اليقين لابن أبي الدنيا",
+     "file": "books/ibn_abi_dunya/Yaqin.tbook.json.gz",
+     "bytes": 7434,
+     "sha256": "b970d4559fce725b390b7e09e89d2ed3e24aaec70555e30c3bc70310bdc0f7d7",
+     "installed_bytes": 55734,
+     "entries": 2,
+     "subject": "كتب ابن أبي الدنيا"
+    },
+    {
+     "id": "book_ibn_abi_dunya_husnzannbillah",
+     "slug": "HusnZannBiLlah",
+     "title": "حسن الظن بالله",
+     "file": "books/ibn_abi_dunya/HusnZannBiLlah.tbook.json.gz",
+     "bytes": 23163,
+     "sha256": "fbe700576efdb4d15b8b41ca5cbd0412127e71390475267c95568daee41f8997",
+     "installed_bytes": 216757,
+     "entries": 140,
+     "subject": "كتب ابن أبي الدنيا :: كتب الأخلاق والسلوك :: كتب العقائد المسندة :: مجموعة ابن أبي الدنيا"
+    },
+    {
+     "id": "book_ibn_abi_dunya_makarimakhlaq",
+     "slug": "MakarimAkhlaq",
+     "title": "مكارم الأخلاق",
+     "file": "books/ibn_abi_dunya/MakarimAkhlaq.tbook.json.gz",
+     "bytes": 67798,
+     "sha256": "3ecfcf17c5d6af82ddc7c38a216ccabc40bf5e1b1d14bb482b232302831c3ba0",
+     "installed_bytes": 604408,
+     "entries": 57,
+     "subject": "كتب ابن أبي الدنيا :: كتب الأخلاق والسلوك :: مجموعة ابن أبي الدنيا"
+    },
+    {
+     "id": "book_ibn_abi_dunya_samt",
+     "slug": "Samt",
+     "title": "الصمت وآداب اللسان",
+     "file": "books/ibn_abi_dunya/Samt.tbook.json.gz",
+     "bytes": 68935,
+     "sha256": "963548fc9d63a08fb261cf5c3127385cbfba4dff01d4b8ae7acc41b44bd7e272",
+     "installed_bytes": 685869,
+     "entries": 33,
+     "subject": "كتب ابن أبي الدنيا"
+    },
+    {
+     "id": "book_ibn_abi_dunya_dhikrmawt",
+     "slug": "DhikrMawt",
+     "title": "ذكر الموت - مجمع",
+     "file": "books/ibn_abi_dunya/DhikrMawt.tbook.json.gz",
+     "bytes": 488,
+     "sha256": "0025758108792dbb6935ab1de1c99fc75909a819778ea2b2abe1b9cee97ba69e",
+     "installed_bytes": 1674,
+     "entries": 1,
+     "subject": ""
+    },
+    {
+     "id": "book_ibn_abi_dunya_ikhlaswaniyya",
+     "slug": "IkhlasWaNiyya",
+     "title": "الإخلاص والنية",
+     "file": "books/ibn_abi_dunya/IkhlasWaNiyya.tbook.json.gz",
+     "bytes": 6224,
+     "sha256": "4dd12bebf39ce2c7295ebf6a1e5b0262c8077c38e9af733d3b8ebf3a77651aca",
+     "installed_bytes": 55983,
+     "entries": 80,
+     "subject": "كتب ابن أبي الدنيا"
+    },
+    {
+     "id": "book_ibn_abi_dunya_rida",
+     "slug": "Rida",
+     "title": "الرضا عن الله بقضائه",
+     "file": "books/ibn_abi_dunya/Rida.tbook.json.gz",
+     "bytes": 15566,
+     "sha256": "9dc7e69cf693ff1b1c854925e693fde850eb86928dcf17ad531b7477880286c9",
+     "installed_bytes": 137315,
+     "entries": 4,
+     "subject": "كتب ابن أبي الدنيا :: كتب الأخلاق والسلوك :: كتب العقائد المسندة"
+    },
+    {
+     "id": "book_ibn_abi_dunya_qanaca",
+     "slug": "Qanaca",
+     "title": "القناعة والتعفف",
+     "file": "books/ibn_abi_dunya/Qanaca.tbook.json.gz",
+     "bytes": 26690,
+     "sha256": "e7f5fa23113fdc37cdc227d4e73107aba78cac5e2ff0161cdb977bd060ee6181",
+     "installed_bytes": 209429,
+     "entries": 49,
+     "subject": "كتب ابن أبي الدنيا"
+    },
+    {
+     "id": "book_ibn_abi_dunya_makaidshaytan",
+     "slug": "MakaidShaytan",
+     "title": "مكائد الشيطان",
+     "file": "books/ibn_abi_dunya/MakaidShaytan.tbook.json.gz",
+     "bytes": 16760,
+     "sha256": "004943d65e5f084229cf2d1ba9a7e1b8c09b399e7b188c30a96ff7271803b38c",
+     "installed_bytes": 142082,
+     "entries": 53,
+     "subject": "كتب ابن أبي الدنيا"
+    },
+    {
+     "id": "book_ibn_abi_dunya_tahajjud",
+     "slug": "Tahajjud",
+     "title": "التهجد وقيام الليل",
+     "file": "books/ibn_abi_dunya/Tahajjud.tbook.json.gz",
+     "bytes": 60787,
+     "sha256": "298369e1df65c54959bd88e5ad8dd26510eac3e308a74e5e021ea6f322e875b1",
+     "installed_bytes": 553082,
+     "entries": 26,
+     "subject": "كتب ابن أبي الدنيا :: كتب الأخلاق والسلوك :: مجموعة ابن أبي الدنيا"
+    }
+   ]
+  },
+  {
+   "id": "ibn_baz",
+   "name": "عبد العزيز بن باز",
+   "death": 1420,
+   "note": "مفتي المملكة العربية السعودية الأسبق رحمه الله.",
+   "books": [
+    {
+     "id": "book_ibn_baz_fatawanurcaladarb",
+     "slug": "FatawaNurCalaDarb",
+     "title": "فتاوى نور على الدرب",
+     "file": "books/ibn_baz/FatawaNurCalaDarb.tbook.json.gz",
+     "bytes": 3135588,
+     "sha256": "dc9b951034192d52989a643189de1744ac655547ca8db300fdc2f5ec6d00877e",
+     "installed_bytes": 32590993,
+     "entries": 1698,
+     "subject": "الفتاوى"
+    },
+    {
+     "id": "book_ibn_baz_majmucfatawa",
+     "slug": "MajmucFatawa",
+     "title": "مجموع فتاوى العلامة عبد العزيز بن باز رحمه الله",
+     "file": "books/ibn_baz/MajmucFatawa.tbook.json.gz",
+     "bytes": 4625492,
+     "sha256": "b0439383dad3dc464fbd3f70de77335a0015ea7c7424bd3a771148b4c0d2391f",
+     "installed_bytes": 43646860,
+     "entries": 4324,
+     "subject": "الفتاوى"
+    }
+   ]
+  },
+  {
+   "id": "ibn_uthaymin",
+   "name": "محمد بن صالح العثيمين",
+   "death": 1421,
+   "note": "الفقيه المفسّر، عضو هيئة كبار العلماء رحمه الله.",
+   "books": [
+    {
+     "id": "book_ibn_uthaymin_fatawaarkanislam",
+     "slug": "FatawaArkanIslam",
+     "title": "فتاوى أركان الإسلام",
+     "file": "books/ibn_uthaymin/FatawaArkanIslam.tbook.json.gz",
+     "bytes": 256433,
+     "sha256": "7383e3e5dce58ab101480bdeace797d1a08cd3f5c79299db8a26e42cd3cf7b97",
+     "installed_bytes": 2410034,
+     "entries": 627,
+     "subject": "الفتاوى"
+    },
+    {
+     "id": "book_ibn_uthaymin_fatawanurcaladarb",
+     "slug": "FatawaNurCalaDarb",
+     "title": "فتاوى نور على الدرب",
+     "file": "books/ibn_uthaymin/FatawaNurCalaDarb.tbook.json.gz",
+     "bytes": 3047097,
+     "sha256": "aa67070f4b7940f51199582484a55f2f9c67589ac207c924c5f94ed7bb614db7",
+     "installed_bytes": 31869193,
+     "entries": 7109,
+     "subject": "الفتاوى - مرقم آليا"
+    },
+    {
+     "id": "book_ibn_uthaymin_majmucfatawa",
+     "slug": "MajmucFatawa",
+     "title": "مجموع فتاوى ورسائل فضيلة الشيخ محمد بن صالح العثيمين",
+     "file": "books/ibn_uthaymin/MajmucFatawa.tbook.json.gz",
+     "bytes": 4576230,
+     "sha256": "b200c648de5456eedf44f3fa32d3947a3bf71a42cb0d0dceb481ffa5ca3348fc",
+     "installed_bytes": 44260576,
+     "entries": 8877,
+     "subject": "الفتاوى"
+    }
+   ]
+  },
+  {
+   "id": "ibn_hisham",
+   "name": "ابن هشام",
+   "death": 213,
+   "note": "عبد الملك بن هشام، راوي السيرة النبوية عن ابن إسحاق.",
+   "books": [
+    {
+     "id": "book_ibn_hisham_siranabawiyya",
+     "slug": "SiraNabawiyya",
+     "title": "السيرة النبوية لابن هشام",
+     "file": "books/ibn_hisham/SiraNabawiyya.tbook.json.gz",
+     "bytes": 662481,
+     "sha256": "6579420a7b07eb0c33693881fb4015d8f131f8a6ab8c6c4d31e221e49352fbe0",
+     "installed_bytes": 6133193,
+     "entries": 2164,
+     "subject": "السيرة والشمائل"
+    }
+   ]
+  },
+  {
+   "id": "ibn_qudama",
+   "name": "ابن قدامة المقدسي",
+   "death": 689,
+   "note": "نجم الدين أحمد بن عبد الرحمن، صاحب مختصر منهاج القاصدين.",
+   "books": [
+    {
+     "id": "book_ibn_qudama_mukhtasarminhajqasidin",
+     "slug": "MukhtasarMinhajQasidin",
+     "title": "مختصر منهاج القاصدين",
+     "file": "books/ibn_qudama/MukhtasarMinhajQasidin.tbook.json.gz",
+     "bytes": 283374,
+     "sha256": "53fbbc1d995ac494b403b8a01524256a4f524752b321b5322064894104a86262",
+     "installed_bytes": 2303008,
+     "entries": 238,
+     "subject": "الرقاق والآداب والأذكار"
+    }
+   ]
+  },
+  {
+   "id": "albani",
+   "name": "محمد ناصر الدين الألباني",
+   "death": 1420,
+   "note": "محدث العصر رحمه الله.",
+   "books": [
+    {
+     "id": "book_albani_sahihadabmufrad",
+     "slug": "SahihAdabMufrad",
+     "title": "صحيح الأدب المفرد للإمام البخاري",
+     "file": "books/albani/SahihAdabMufrad.tbook.json.gz",
+     "bytes": 105934,
+     "sha256": "ec39d28e17be406f16625158ac9bb8fa61828b3505b6c4c3130e1662d5ca8366",
+     "installed_bytes": 929788,
+     "entries": 214,
+     "subject": "كتب الألباني"
+    }
+   ]
+  }
+ ]
+}
