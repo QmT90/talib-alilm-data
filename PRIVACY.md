@@ -2,14 +2,15 @@
 
 آخر تحديث: ديسمبر 2026
 
-تطبيق «طالب العلم» تطبيق إسلامي مجاني يعمل دون إنترنت. **لا يجمع التطبيق أي بيانات شخصية، ولا يرسلها إلى أي جهة، ولا يحتوي إعلانات ولا أدوات تتبّع أو تحليلات.**
+تطبيق «طالب العلم» تطبيق إسلامي مجاني يعمل دون إنترنت. **لا يجمع التطبيق أي بيانات شخصية ولا يحتفظ بها على أي خادم، ولا يحتوي إعلانات ولا أدوات تتبّع أو تحليلات.** الاستثناء الوحيد موقعك التقريبي عند تدقيق مواقيت الصلاة كما هو مبيّن أدناه.
 
 ## ما يبقى على جهازك فقط
 - اسمك الذي تكتبه عند أول تشغيل، ومحفوظاتك وتعليقاتك وتظليلك، ومواضع قراءتك، وتقدّمك في لعبة الأسئلة، وإعداداتك.
 - كل ذلك محفوظ داخل التطبيق على جهازك، ويُحذف بحذف التطبيق. ميزة «النسخ الاحتياطي» تصنع ملفًا تحفظه أنت بنفسك، ولا يُرفع إلى أي مكان.
 
 ## الموقع
-- يُستخدم الموقع (إن سمحت به) لحساب مواقيت الصلاة واتجاه القبلة على جهازك فقط، ولا يُرسل إلى أي خادم.
+- يُستخدم الموقع (إن سمحت به) لحساب مواقيت الصلاة واتجاه القبلة على جهازك.
+- **تدقيق المواقيت من الإنترنت** (مفعّل افتراضيًا، ويمكن إيقافه من صفحة مواقيت الصلاة): يرسل التطبيق مرة في الأسبوع تقريبًا إحداثيات تقريبية مقرّبة لمسافة نحو كيلومتر واحد، مع جهة الحساب المختارة، إلى موقع AlAdhan (api.aladhan.com) ليجلب مواقيت الشهر حسب الجهة الرسمية لبلدك. لا يُرسل معها اسمك ولا أي معرّف لجهازك.
 - لعرض اسم مدينتك يستعين التطبيق بخدمة تحويل الإحداثيات المدمجة في نظام جوالك (Android/iOS)، وقد يتصل نظام الجوال بخدماته لذلك وفق سياسة الشركة المصنّعة.
 - يمكنك بدلًا من ذلك اختيار مدينتك من القائمة دون السماح بالموقع.
 
@@ -18,7 +19,7 @@
 - وضع الصامت التلقائي وقت الصلاة (اختياري) يغيّر وضع الصوت في جهازك ولا يرسل شيئًا.
 
 ## الاتصال بالإنترنت
-لا يتصل التطبيق بالإنترنت إلا عندما تطلب تحميل محتوى، ويُعرض لك قبل التحميل حجمه ومصدره:
+سوى تدقيق المواقيت المذكور أعلاه، لا يتصل التطبيق بالإنترنت إلا عندما تطلب تحميل محتوى، ويُعرض لك قبل التحميل حجمه ومصدره:
 - التفاسير وكتب الحديث وكتب العلماء والروايات: من مستودع التطبيق العام على GitHub (raw.githubusercontent.com).
 - التلاوات الصوتية: من موقع EveryAyah.com.
 
@@ -34,10 +35,10 @@
 
 # Privacy Policy — «Talib al-Ilm»
 
-Talib al-Ilm is a free, offline Islamic app. **It collects no personal data, sends nothing to anyone, and contains no ads, trackers or analytics.**
+Talib al-Ilm is a free, offline Islamic app. **It collects no personal data, stores nothing on any server, and contains no ads, trackers or analytics.** The only exception is your approximate location when refining prayer times (below).
 
 - Your name, bookmarks, notes, highlights, reading positions, quiz progress and settings stay on your device only. Backups are files you keep yourself.
-- Location (if allowed) is used on the device to compute prayer times and the qibla; it is never sent to a server. To show your city name the app uses the phone's built-in geocoder, which may contact the platform's services.
+- Location (if allowed) is used on the device to compute prayer times and the qibla. When "refine times online" is on (default; can be turned off on the prayer times page) the app sends, about once a week, coordinates rounded to about 1 km and the chosen calculation authority to AlAdhan (api.aladhan.com) to fetch the month's official times. No name or device identifier is sent. To show your city name the app uses the phone's built-in geocoder, which may contact the platform's services.
 - Notifications and alarms (adhan, iqama, adhkar, fasting reminders) are scheduled on the device. Optional auto-silent mode changes the phone's ringer locally.
 - The app goes online only when you ask to download content: books, tafsir and recitations from raw.githubusercontent.com (the app's public data repository) and EveryAyah.com.
 - Contact: salehalmaqsoa@gmail.com
