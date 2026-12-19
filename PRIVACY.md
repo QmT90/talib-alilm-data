@@ -1,8 +1,8 @@
-# سياسة الخصوصية — تطبيق «طالب العلم»
+# سياسة الخصوصية — تطبيق «الجامع»
 
 آخر تحديث: ديسمبر 2026
 
-تطبيق «طالب العلم» تطبيق إسلامي مجاني يعمل دون إنترنت. **لا يجمع التطبيق أي بيانات شخصية ولا يحتفظ بها على أي خادم، ولا يحتوي إعلانات ولا أدوات تتبّع أو تحليلات.** الاستثناء الوحيد موقعك التقريبي عند تدقيق مواقيت الصلاة كما هو مبيّن أدناه.
+تطبيق «الجامع» تطبيق إسلامي مجاني يعمل دون إنترنت. **لا يجمع التطبيق أي بيانات شخصية ولا يحتفظ بها على أي خادم، ولا يحتوي إعلانات ولا أدوات تتبّع أو تحليلات.** الاستثناء الوحيد موقعك التقريبي عند تدقيق مواقيت الصلاة كما هو مبيّن أدناه.
 
 ## ما يبقى على جهازك فقط
 - اسمك الذي تكتبه عند أول تشغيل، ومحفوظاتك وتعليقاتك وتظليلك، ومواضع قراءتك، وتقدّمك في لعبة الأسئلة، وإعداداتك.
@@ -33,9 +33,9 @@
 
 ---
 
-# Privacy Policy — «Talib al-Ilm»
+# Privacy Policy — «Al-Jami'»
 
-Talib al-Ilm is a free, offline Islamic app. **It collects no personal data, stores nothing on any server, and contains no ads, trackers or analytics.** The only exception is your approximate location when refining prayer times (below).
+Al-Jami' is a free, offline Islamic app. **It collects no personal data, stores nothing on any server, and contains no ads, trackers or analytics.** The only exception is your approximate location when refining prayer times (below).
 
 - Your name, bookmarks, notes, highlights, reading positions, quiz progress and settings stay on your device only. Backups are files you keep yourself.
 - Location (if allowed) is used on the device to compute prayer times and the qibla. When "refine times online" is on (default; can be turned off on the prayer times page) the app sends, about once a week, coordinates rounded to about 1 km and the chosen calculation authority to AlAdhan (api.aladhan.com) to fetch the month's official times. No name or device identifier is sent. To show your city name the app uses the phone's built-in geocoder, which may contact the platform's services.
