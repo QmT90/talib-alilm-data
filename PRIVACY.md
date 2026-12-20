@@ -19,7 +19,7 @@
 - وضع الصامت التلقائي وقت الصلاة (اختياري) يغيّر وضع الصوت في جهازك ولا يرسل شيئًا.
 
 ## الاتصال بالإنترنت
-سوى تدقيق المواقيت المذكور أعلاه، لا يتصل التطبيق بالإنترنت إلا عندما تطلب تحميل محتوى، ويُعرض لك قبل التحميل حجمه ومصدره:
+سوى تدقيق المواقيت المذكور أعلاه، لا يتصل التطبيق بالإنترنت إلا عندما تطلب ذلك بنفسك: تحميل محتوى (ويُعرض لك قبله حجمه ومصدره)، أو تشغيل تلاوة لسورة غير محمّلة، فتُبثّ آياتها مباشرة من EveryAyah.com دون أن يُرسل معها أي معلومات عنك. المصادر:
 - التفاسير وكتب الحديث وكتب العلماء والروايات: من مستودع التطبيق العام على GitHub (raw.githubusercontent.com).
 - التلاوات الصوتية: من موقع EveryAyah.com.
 
@@ -40,5 +40,5 @@ Al-Jami' is a free, offline Islamic app. **It collects no personal data, stores 
 - Your name, bookmarks, notes, highlights, reading positions, quiz progress and settings stay on your device only. Backups are files you keep yourself.
 - Location (if allowed) is used on the device to compute prayer times and the qibla. When "refine times online" is on (default; can be turned off on the prayer times page) the app sends, about once a week, coordinates rounded to about 1 km and the chosen calculation authority to AlAdhan (api.aladhan.com) to fetch the month's official times. No name or device identifier is sent. To show your city name the app uses the phone's built-in geocoder, which may contact the platform's services.
 - Notifications and alarms (adhan, iqama, adhkar, fasting reminders) are scheduled on the device. Optional auto-silent mode changes the phone's ringer locally.
-- The app goes online only when you ask to download content: books, tafsir and recitations from raw.githubusercontent.com (the app's public data repository) and EveryAyah.com.
+- The app goes online only when you ask it to: downloading content (books, tafsir and recitations from raw.githubusercontent.com, the app's public data repository, and EveryAyah.com), or playing a recitation of a surah that is not downloaded, which streams the ayahs from EveryAyah.com without sending any information about you.
 - Contact: salehalmaqsoa@gmail.com
